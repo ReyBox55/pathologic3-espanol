@@ -1,0 +1,16 @@
+PATHOLOGIC 3 EN ESPAÑOL (traducción no oficial de fans)
+Autor: ReyBox
+
+En la traducción se ha usado inteligencia artificial (Claude, de Anthropic)
+como herramienta, dirigida y probada por el autor. No es una traducción
+oficial ni está respaldada por los creadores del juego. Necesitas el juego.
+
+INSTALAR
+  1. Doble clic en INSTALAR.bat (busca el juego solo; si no, te pide la carpeta).
+  2. En el juego: Configuración > Otros > Texto > Español.
+
+QUITAR
+  Doble clic en DESINSTALAR.bat.
+
+SI STEAM ACTUALIZA EL JUEGO
+  Vuelve a ejecutar INSTALAR.bat.
