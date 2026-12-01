@@ -13,7 +13,7 @@ En la traducción se ha usado **inteligencia artificial** (Claude, de Anthropic)
 
 ## Cómo instalarla (Windows)
 
-1. Descarga el ZIP: botón verde **Code > Download ZIP** (o la última versión en **Releases**).
+1. Descarga el ZIP: botón verde **Code > Download ZIP**.
 2. Descomprímelo en cualquier carpeta.
 3. Haz doble clic en **INSTALAR.bat**. Busca el juego solo; si no lo encuentra, te pedirá la carpeta del juego (en Steam: clic derecho en el juego > Administrar > Ver archivos locales).
 4. En el juego: **Configuración > Otros > Texto > Español**.
